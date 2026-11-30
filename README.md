@@ -1,3 +1,11 @@
+# Aureon Agency Website
+
+Portfolio website for Aureon, built with React, Vite, Tailwind CSS and Framer Motion.
+
+🎬 **Preview video:** [aureon-website-preview.mp4](https://github.com/muhammadluthfi210869/porto_aureon_agency/releases/download/preview-video/aureon-website-preview.mp4) (moved to a release to keep the repo small)
+
+---
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
